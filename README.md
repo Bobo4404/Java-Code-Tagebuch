@@ -1,6 +1,7 @@
-# Java Code Tagebuch
+# Code-Tagebuch: Java & SQL
 
-Mein Lerntagebuch zu **prozeduraler & objektorientierter Programmierung** mit Java.
+Mein Lerntagebuch zu **prozeduraler & objektorientierter Programmierung** mit Java
+und zu **Datenbanken mit SQL** (Teil [SQL/](SQL/)).
 Jeder Ordner ist ein Unterrichtstag, darin liegt pro Projekt ein lauffähiges Programm.
 
 | Tag | Datum | Thema | Programme |
@@ -22,10 +23,29 @@ Jeder Ordner ist ein Unterrichtstag, darin liegt pro Projekt ein lauffähiges Pr
 | [Tag 15](Tag15_2026-11-20/) | 20.11. | Stack: push, pop, Fehlerbehandlung | 4 |
 | [Tag 16](Tag16_2026-11-23/) | 23.11. | Vererbung (extends) | 5 |
 | [Tag 17](Tag17_2026-11-24/) | 24.11. | Methoden überschreiben, super | 5 |
+| [Tag 18](Tag18_2026-11-25/) | 25.11. | Überladen und Überschreiben gleichzeitig, getter/setter, Zugriff (private) | 4 |
+| [Tag 19](Tag19_2026-11-26/) | 26.11. | Konstruktoren, Fehlerbehandlung im Setter, Testen | 5 |
+| [Tag 20](Tag20_2026-11-27/) | 27.11. | Mehrere Konstruktoren parallel, Zwischengrößen | 4 |
+| [Tag 21](Tag21_2026-11-30/) | 30.11. | Klausurvorbereitung, Zwischengrößen im Konstruktor | 1 |
 
-**Insgesamt:** 88 Programme
+**Insgesamt:** 102 Programme
 
-## Ausführen
+## SQL
+
+Ab 02.12. Datenbanken. Details und Ausführen: [SQL/README.md](SQL/README.md)
+
+| Tag | Datum | Thema | Dateien |
+|---|---|---|---|
+| [SQL Tag 1](SQL/Tag01_2026-12-02/) | 02.12. | SELECT, WHERE, ORDER BY, LIMIT, BETWEEN, IN (world) | 2 |
+| [SQL Tag 2](SQL/Tag02_2026-12-03/) | 03.12. | LIKE, Aggregatfunktionen, erste JOINs (sakila) | 3 |
+| [SQL Tag 3](SQL/Tag03_2026-12-04/) | 04.12. | JOINs über mehrere Tabellen (world) | 2 |
+| [SQL Tag 4](SQL/Tag04_2026-12-07/) | 07.12. | GROUP BY, HAVING, COUNT/SUM/AVG, DATE() (sakila) | 2 |
+| [SQL Tag 5](SQL/Tag05_2026-12-08/) | 08.12. | Datenbank anlegen: CREATE TABLE, Primär- und Fremdschlüssel (Zoo) | 3 |
+| [SQL Tag 6](SQL/Tag06_2026-12-09/) | 09.12. | Abfragen, INSERT und DELETE mit Unterabfragen (Zoo) | 1 |
+| [SQL Tag 7](SQL/Tag07_2026-12-10/) | 10.12. | Datenmodellierung: m:n, Selbstbezug, Workbench-Modell (DVD, Fußball) | 6 |
+| [SQL Tag 8](SQL/Tag08_2026-12-11/) | 11.12. | Datenmodellierung in Workbench (Schiedsrichter) | 1 |
+
+## Ausführen (Java)
 
 Voraussetzung: ein JDK (z. B. Java 21 oder neuer).
 

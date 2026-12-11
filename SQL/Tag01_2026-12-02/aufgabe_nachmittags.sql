@@ -1,0 +1,17 @@
+-- Alle nachfolgenden Aufgaben gelten für die world-Datenbank.
+
+-- Aufgabe:
+-- a) Alle Städte mit einer Einwohnerzahl von über 2 Mio.
+-- b) Die neun Länder mit der höchsten Lebenserwartung.
+-- c) Welche Länder wurden nach 1920 unabhängig? Sortiert nach dem Jahr der Unabhängigkeit absteigend.
+-- d) Alle Städte mit dem CountryCode NLD und einer Bevölkerungszahl von über 100.000
+-- e) Nur die Städtenamen, deren Städte eine Einwohnerzahl von 200.000 bis 300.000 besitzen
+-- f) Welche Länder haben die Regierungsform "Republic" oder "Federal Republic" oder "Monarchy"?
+-- g) In welchem afrikanischen Land ist die Lebenserwartung am höchsten?
+-- h) Welche drei Länder in Süd-Amerika haben die höchste Einwohnerzahl?
+-- i) Welche Länder wurden von 1900 bis 1910 oder von 1960 bis 1970 unabhängig?
+-- j) Welche Länder aus Nord-Amerika und Süd-Amerika haben eine Bevölkerungszahl von über 8 Mio.
+-- k) Welche Länder in Europa und welche Länder in Afrika haben eine durchschnittliche 
+--    Lebenserwartung von 60 bis 70 Jahren?
+-- l) Wie viele Länder gibt es auf dem Kontinent Europa?
+-- m) Welche Ländernamen enden mit "an"?

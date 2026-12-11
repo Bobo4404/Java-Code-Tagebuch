@@ -1,0 +1,14 @@
+-- Alle SQL-Aufgaben gehören zur world-Datenbank
+
+-- 1. Top-10 Städte Europas nach Einwohnerzahl (mit Ländernamen).
+-- 2. Alle offiziellen Sprachen in Südamerika (ohne Duplikate), alphabetisch.
+-- 3. Die 20 bevölkerungsreichsten Länder in Asien mit Lebenserwartung.
+-- 4. Städte in Deutschland (DEU) mit > 500.000 Einwohnern, nach Name sortiert.
+-- 5. Top-5 Länder mit größter Fläche in Afrika (Name, Region, Fläche).
+-- 6. Hauptstädte Europas (Stadt + Land), nach Stadtname aufsteigend sortiert.
+-- 7. Top-10 Städte (Einwohner) und Land – Hier nur die 10 größten Städte weltweit (mit Land)
+-- 8. Länder in der Region "Caribbean" mit GNP > 10.000 (absteigend nach GNP).
+-- 9. Städte in USA im District ‘California’, nach Einwohnerzahl (Top-15).
+-- 10. Länder, deren Hauptstadt > 1 Mio Einwohner hat (mit Hauptstadtname & -bevölkerung).
+-- 11. Städte die mit dem Namen "San" beginnen, mit zugehörigem Land, top-25 nach Bevölkerungzahl absteigend  sortiert.
+-- 12. Welche Sprachen werden in "Germany" gesprochen?
