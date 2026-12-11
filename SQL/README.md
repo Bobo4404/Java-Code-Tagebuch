@@ -11,7 +11,7 @@ SQL-Teil des Kurses Datenbanken: Abfragen auf den Beispieldatenbanken `world` un
 | [Tag 5](Tag05_2026-12-08/) | 08.12. | Datenbank anlegen: CREATE TABLE, Primär- und Fremdschlüssel (Zoo) | 3 |
 | [Tag 6](Tag06_2026-12-09/) | 09.12. | Abfragen, INSERT und DELETE mit Unterabfragen (Zoo) | 1 |
 | [Tag 7](Tag07_2026-12-10/) | 10.12. | Datenmodellierung: m:n, Selbstbezug, Workbench-Modell (DVD, Fußball) | 6 |
-| [Tag 8](Tag08_2026-12-11/) | 11.12. | Fußball-Modell nach Vorbild des Dozenten (16 Tabellen) | 2 |
+| [Tag 8](Tag08_2026-12-11/) | 11.12. | Fußball-Modell nach Vorbild des Dozenten, Olympia-Modell | 5 |
 
 **Nachschlagen:** [befehle_sammlung.sql](befehle_sammlung.sql) (SELECT bis JOIN, mit Kommentaren), [befehle_funktionen.sql](befehle_funktionen.sql).
 
