@@ -44,6 +44,7 @@ Ab 02.12. Datenbanken. Details und Ausführen: [SQL/README.md](SQL/README.md)
 | [SQL Tag 6](SQL/Tag06_2026-12-09/) | 09.12. | Abfragen, INSERT und DELETE mit Unterabfragen (Zoo) | 1 |
 | [SQL Tag 7](SQL/Tag07_2026-12-10/) | 10.12. | Datenmodellierung: m:n, Selbstbezug, Workbench-Modell (DVD, Fußball) | 6 |
 | [SQL Tag 8](SQL/Tag08_2026-12-11/) | 11.12. | Fußball-Modell nach Vorbild des Dozenten, Olympia-Modell | 5 |
+| [SQL Tag 9](SQL/Tag09_2026-12-14/) | 14.12. | Datenbank für einen Onlineshop | 3 |
 
 ## Ausführen (Java)
 

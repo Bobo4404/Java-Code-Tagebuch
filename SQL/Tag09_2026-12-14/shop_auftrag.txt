@@ -1,0 +1,26 @@
+Auftrag: Ihre Firma soll einen kleinen Onlineshop für einen Laden entwerfen, 
+der unterschiedliche Produkte anbietet. Die Anzahl der verschiedenen 
+angebotenen Produkte überschreitet nicht die Zahl 100. 
+
+Sie sind zuständig für die Erstellung der Datenbank.
+
+Folgende Punkte hat der Auftraggeber genannt:
+
+- Auf der Startseite sollen alle Kategorien in einem Menü angezeigt werden
+- Durch Klick auf eine Kategorie sollen die zugehörigen Artikel angezeigt werden
+- Artikel gehören zu jeweils einer Kategorie
+- Artikel haben eine Artikelnummer, einen Namen, eine Beschreibung, ein Bild und einen Preis
+- Die Besucher sollen sich registrieren können
+- Die Besucher sollen Artikel in einen Warenkorb (realisiert als Session - nicht in der Datenbank!) legen können (auch ohne Registrierung)
+- Der Inhalt des Warenkorbs soll jederzeit angezeigt werden können
+- Im Warenkorb soll die Möglichkeit bestehen, die Menge der Artikel die bestellt werden sollen zu verändern
+- Um die Bestellung abzuschicken, ist vorher ein Login/eine Registrierung notwendig
+- Der registrierte Besucher soll sich einloggen/ausloggen können
+- Der Kunde soll bei jeder Bestellung die Möglichkeit haben eine neue Lieferadresse anzugeben
+- Im Benutzerbereich sollen alle bisherigen Bestellungen (inkl. Rechnung) angezeigt werden
+- Im Benutzerbereich soll die Möglichkeit bestehen Benutzerdaten zu ändern
+- Die MwSt für alle angebotenen Artikel beträgt 19%
+- Nur Vorkasse 
+- Keine Versandkosten
+- Nur innerhalb von Deutschland wird beliefert 
+- Lieferung nur an Privatpersonen
